@@ -1,0 +1,76 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+/.nyc_output
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+npm-debug.*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build artifacts
+/build
+/dist
+android/app/debug
+android/app/release
+ios/Pods
+ios/Podfile.lock
+ios/*.xcworkspace
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Sensitive data
+*.keystore
+*.jks
+.env.production
+firebase-config.json
+
+# App Store Connect
+*.mobileprovision
+*.ipa
+*.app
+
+# Google Play
+*.aab
+*.apk
+
+# Logs
+logs/
+*.log
+
+# Cache
+.cache/
+.next/
+out/
+
+# Detox
+artifacts/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# IDE plugins
+.eslintcache
+.prettier-cache
